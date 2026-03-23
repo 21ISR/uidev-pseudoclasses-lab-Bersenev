@@ -6,3 +6,68 @@ body {
     gap: 20px;
     margin-top: 50px;
 }
+
+button {
+    background: #3498db;
+    outline: none;
+    border: none;
+    color: white;
+}
+
+button:hover {
+    background: #2980b9;
+    outline: none;
+    border: none;
+    color: white;
+}
+
+button:active {
+    background: #1c5985;
+    outline: none;
+    border: none;
+    color: white;
+}
+
+input {
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+input:disabled {
+    background: #f0f0f0;
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+a:link {
+    color: #3498db;
+}
+
+
+a:visited {
+    color: #aaa;
+}
+
+a:hover {
+    color: #2980b9;
+}
+
+a:active {
+    color: #1c5985;
+}
+
+li:nth-child(odd) {
+    background-color: #1c5985;
+}
+
+li:nth-child(even) {
+    background-color: #3498db;
+}
+input[type="checkbox"]:checked + label {
+  color: #ccc;
+  font-weight: bold;
+}
